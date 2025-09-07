@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!--
+Page: A4 layout demo
+Purpose: Simulates an A4-sized printable page with Khmer heading and an image.
+Notes:
+- Uses cm units and box-shadow to emulate paper on screen.
+- Deprecated tags (center, font) are retained for the exercise; prefer CSS in production.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* A4-sized container acting as the canvas for printable content */
+        .A4{
+            width: 21cm;
+            height: 29.7cm;
+            background: white;
+            box-shadow: 0px 0px 15px 0px rgb(175, 123, 130);
+            margin: auto;
+            /* padding: 30px; */
+        }
+        </style>
+</head>
+<body>
+    <!-- Centering via deprecated <center> tags kept to mirror original layout -->
+    <!-- <center> -->
+        <!-- A4 page content area -->
+        <div class="A4"> 
+            <center>
+                <p align="right"> <font face="Khmer OS Muol Light">ព្រះរាជាណាចក្រកម្ពុជា&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>ជាតិ សាសនា ព្រះមហាក្សត្រ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+            </center>
+            <hr width="150px" color="black" align="right" style="margin-right: 78px;" size="2px">
+            <img src="1.jpg" >
+        </div>
+    <!-- </center> -->
+</body>
+</html>

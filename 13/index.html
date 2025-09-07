@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!--
+Page: Media demo
+Purpose: Demonstrates embedding a video and a PDF, with a direct download link.
+Notes:
+- Autoplay and loop are enabled for the video; some browsers may restrict autoplay.
+- The <embed> tag is used for simplicity; in production consider <object> or dedicated viewers.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Video player with poster image -->
+    <video src="Screen Recording 2025-06-16 135143.mp4"
+        controls
+        width="700px"
+        poster="unnamed.jpg" 
+        autoplay
+        loop>
+    </video>
+
+    <!-- Inline PDF preview -->
+    <br>
+    <embed src="12.pdf" type="" width="500px" height="700px">
+        <br><br><br>
+    <!-- Fallback direct download link for the PDF -->
+    <a href="12.pdf">Download PDF</a>
+</body>
+</html>
